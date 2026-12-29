@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "sources": [
+    {
+      "sourceId": "tms-lost-canvas-2009-episode-02-es",
+      "animeId": "kitsu_4458",
+      "episodeNumber": 2,
+      "provider": "TMS Anime Latino · Español latino",
+      "kind": "YOUTUBE_VIDEO",
+      "resourceId": "6Vbl9PMI2sg",
+      "moderationStatus": "APPROVED"
+    }
+  ]
+}
